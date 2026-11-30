@@ -192,12 +192,24 @@ discountCodes = [
     {
         code: "CHRISTMAZZ",
         discount: .70,
+    },
+    {
+        code:"neegy",
+        discount: .2,
+    },
+    {
+        code: "hemmyboy",
+        discount: .8,
+    },
+    {
+        code:"ANDYWENGSUCKS",
+        discount:2
     }
 ]
 const Usercart = {}
 let total = 0
 const htmltotal = document.querySelector(".total")
-console.log(htmltotal.querySelector('p'))
+
 
 
 
@@ -212,15 +224,21 @@ function rbg(thing){
 
 function coupon(inputcode){
     let discount = 1
+    let diddy = discountCodes.length;
     discountCodes.forEach((workcode) =>{
-        if(workcode.code === inputcode){
+        
+        if(workcode.code == inputcode){
             discount = workcode.discount
         }
         else{
-            discount = 1;
+            diddy -= 1;
         }
-    })
-    return discount;
+    }
+)
+    if(diddy != 0){
+     return discount;
+    }
+    else{ return false}
 }
 
 
@@ -231,7 +249,7 @@ function calctotal(carttotal){
         total += Usercart[key].price * Usercart[key].stock
     })
 
-    htmltotal.querySelector('p').textContent = `${total}`
+    htmltotal.querySelector('p').textContent = `$${total}`
     return total
 }
 function inject(item,ind){
@@ -383,7 +401,17 @@ document.querySelector(".filter").addEventListener("submit", function (event) {
  });
 document.querySelector(".coupon").addEventListener("submit", function(event){
     event.preventDefault();
+    valids = document.querySelector(".valid");
+    valids.style.display = "none";
     let x = document.querySelector("#couponcode");
-    total = calctotal(total) * coupon(x.value);
-    
+    if(coupon(x.value) === false){
+        console.log("sus");
+        valids.style.display = "flex";
+    }
+    else{
+        totals = calctotal(total) * coupon(x.value);
+        console.log(totals);
+        htmltotal.querySelector('p').textContent = `$${totals}`
+
+    }
 })

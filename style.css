@@ -270,3 +270,21 @@ body{
   font-size: 2rem; 
   margin: 0;       
 }
+.valid{
+    display: none;
+    justify-content: left;
+    font-size: 30px;
+    color: red;
+}
+.coupon label{
+    font-size: 23px;
+    font-weight: 800;
+    background-color: white;
+    border-radius: 3px;
+    padding: 2px;
+}
+.coupon input{
+    width: 10rem;
+    height: 30px;
+    font-size: 20px;
+}
