@@ -1,9 +1,10 @@
+
 const games = 
 [
     {                                                        //1
         name: "Balatro",
         price: 20,
-        genre: ["strategy", "indie"],
+        genre: ["strategy", "indie", "roguelike", "deck-builder", "card game", "single player"],
         image: "img/Balatro.webp",
         stock: 45,
         description: "A poker-themed roguelike deck-building game focused on playing illegal poker hands and acquiring game-changing jokers."
@@ -12,7 +13,7 @@ const games =
     {                                                        //2
         name: "City Skylines",
         price: 50,
-        genre: ["strategy", "simulator"],
+        genre: ["strategy", "simulator", "city-builder", "management", "sandbox", "single player"],
         image: "img/City Skylines.jpg",
         stock: 12,
         description: "A comprehensive city-building simulator where players design, manage, and expand road networks, zones, and public services."
@@ -21,7 +22,7 @@ const games =
     {                                                        //3
         name: "Lethal Company",
         price: 20,
-        genre: ["horror", "indie"],
+        genre: ["horror", "indie", "co-op", "multiplayer", "survival", "first-person"],
         image: "img/Lethal Company.webp",
         stock: 85,
         description: "A co-op horror game where players scavenge industrial scrap moons while evading terrifying monsters to meet a corporate quota."
@@ -30,7 +31,7 @@ const games =
     {                                                         //4
         name: "Phasmophobia",
         price: 30,
-        genre: ["puzzle", "indie", "tactical"],
+        genre: ["puzzle", "indie", "tactical", "horror", "co-op", "multiplayer", "first-person"],
         image: "img/Phas.webp",
         stock: 30,
         description: "A psychological ghost-hunting co-op game where investigators use specialized equipment to identify paranormal entities."
@@ -39,7 +40,7 @@ const games =
     {                                                        //5
         name: "Microsoft Flight Simulator",
         price: 180,
-        genre: ["simulator"],
+        genre: ["simulator", "aviation", "open world", "single player", "multiplayer"],
         image: "img/Mflightsim.webp",
         stock: 5,
         description: "An ultra-realistic flight simulation game featuring a globally scaled map powered by real satellite imagery and weather data."
@@ -48,7 +49,7 @@ const games =
     {                                                        //6
         name: "DOTA 2",
         price: 0,
-        genre: ["strategy", "multiplayer"],
+        genre: ["strategy", "multiplayer", "moba", "action", "tactical", "competitive"],
         image: "img/dota2.jpg",
         stock: 500,
         description: "A classic multiplayer online battle arena (MOBA) game where two teams of five compete to destroy the opposing base's Ancient."
@@ -57,7 +58,7 @@ const games =
     {                                                        //7
         name: "CSGO",
         price: 0,
-        genre: ["strategy", "multiplayer, shooter"],
+        genre: ["strategy", "multiplayer", "shooter", "fps", "tactical", "action", "competitive"],
         image: "img/csgo.avif",
         stock: 450,
         description: "A tactical multiplayer first-person shooter pitting teams of terrorists and counter-terrorists against each other in objective-based rounds."
@@ -66,7 +67,7 @@ const games =
     {                                                        //8
         name: "Dead by Daylight",
         price: 7.99,
-        genre: ["survival", "horror", "action"],
+        genre: ["survival", "horror", "action", "multiplayer", "asymmetrical", "stealth"],
         image: "img/dbd.jpeg",
         stock: 25,
         description: "An asymmetrical multiplayer survival horror game where one ruthless killer hunts down four survivors trying to escape."
@@ -75,7 +76,7 @@ const games =
     {                                                        //9
         name: "Red Dead Redemption 2",
         price: 60,
-        genre: ["action", "adventure", "open world"],
+        genre: ["action", "adventure", "open world", "western", "shooter", "story-driven", "single player", "multiplayer"],
         image: "img/reddead.jpg",
         stock: 18,
         description: "An epic open-world Western adventure following outlaw Arthur Morgan and the Van der Linde gang at the dawn of the modern age."
@@ -84,7 +85,7 @@ const games =
     {                                                        //10
         name: "HELLDIVERS",
         price: 35,
-        genre: ["co-op shooter", "action"],
+        genre: ["co-op shooter", "shooter", "action", "multiplayer", "co-op", "sci-fi", "tactical"],
         image: "img/helldiver.jpg",
         stock: 40,
         description: "A chaotic co-op shooter focused on fighting galactic alien threats across hostile planets with heavy firepower."
@@ -93,7 +94,7 @@ const games =
     {                                                        //11
         name: "Stardew Valley",
         price: 15,
-        genre: ["strategy", "indie", "adventure", "simulator"],
+        genre: ["strategy", "indie", "adventure", "simulator", "rpg", "farming sim", "co-op", "single player"],
         image: "img/stardew.jpg",
         stock: 60,
         description: "A relaxing farming life sim where players cultivate land, raise animals, fish, mine, and befriend local villagers."
@@ -102,7 +103,7 @@ const games =
     {                                                        //12
         name: "Overwatch",
         price: 0,
-        genre: ["shooter", "multiplayer"],
+        genre: ["shooter", "fps", "multiplayer", "hero shooter", "action", "competitive"],
         image: "img/ow2.webp",
         stock: 300,
         description: "A vibrant hero-based team shooter featuring diverse characters with unique roles and abilities."
@@ -111,7 +112,7 @@ const games =
     {                                                        //13
         name: "Maple Story 2",
         price: 0,
-        genre: ["MMORPG", "multiplayer"],
+        genre: ["mmorpg", "rpg", "multiplayer", "adventure", "sandbox", "fantasy"],
         image: "img/maplestory.png",
         stock: 150,
         description: "A 3D block-based MMORPG offering social gameplay, custom housing, exploration, and dungeon crawling."
@@ -120,7 +121,7 @@ const games =
     {                                                        //14
         name: "Cyberpunk 2077",
         price: 60,
-        genre: ["open world", "action"],
+        genre: ["open world", "action", "rpg", "fps", "shooter", "sci-fi", "story-driven", "single player"],
         image: "img/cyberp.jpg_large",
         stock: 22,
         description: "An open-world action RPG set in a dystopian futuristic metropolis centering on a mercenary tangled up in a cybernetic conspiracy."
@@ -129,7 +130,7 @@ const games =
     {                                                        //15
         name: "The Elder Scrolls",
         price: 30,
-        genre: ["RPG", "fantasy"],
+        genre: ["rpg", "fantasy", "open world", "action", "adventure", "single player"],
         image: "img/elderR.webp",
         stock: 35,
         description: "A grand fantasy role-playing franchise known for massive open worlds, deep lore, and absolute character freedom."
@@ -138,7 +139,7 @@ const games =
     {                                                        //16
         name: "Baldur's Gate 3",
         price: 60,
-        genre: ["RPG", "strategy"],
+        genre: ["rpg", "strategy", "fantasy", "turn-based", "tactical", "adventure", "story-driven", "co-op", "single player"],
         image: "img/bald.jpg",
         stock: 50,
         description: "A critically acclaimed story-driven Dungeons & Dragons RPG featuring tactical turn-based combat and immense narrative choice."
@@ -147,7 +148,7 @@ const games =
     {                                                        //17
         name: "Forza Horizon 6",
         price: 70,
-        genre: ["Racing", "multiplayer"],
+        genre: ["racing", "multiplayer", "open world", "sports", "arcade", "single player"],
         image: "img/forza.jpg",
         stock: 14,
         description: "An open-world arcade racing game focused on high-speed exploration, dynamic weather, and diverse car collections."
@@ -156,7 +157,7 @@ const games =
     {                                                        //18
         name: "NBA 2k26",
         price: 40,
-        genre: ["single player", "multiplayer", "co-op"],
+        genre: ["single player", "multiplayer", "co-op", "sports", "simulator", "basketball", "competitive"],
         image: "img/nba2k26.jpg",
         stock: 28,
         description: "A premier basketball simulation game featuring realistic player mechanics, career modes, and online league competitions."
@@ -165,7 +166,7 @@ const games =
     {                                                        //19
         name: "Unturned",
         price: 5,
-        genre: ["survival", "multiplayer"],
+        genre: ["survival", "multiplayer", "sandbox", "open world", "zombie", "action", "indie", "shooter"],
         image: "img/unturned.png",
         stock: 200,
         description: "A sandbox zombie survival game where players scavenge supplies, build bases, and cooperate or fight in open multiplayer servers."
@@ -174,7 +175,7 @@ const games =
     {                                                        //20
         name: "No Man's Sky",
         price: 60,
-        genre: ["open world", "singleplayer"],
+        genre: ["open world", "single player", "multiplayer", "sci-fi", "survival", "exploration", "sandbox", "adventure"],
         image: "img/noman.jpg",
         stock: 24,
         description: "A sci-fi exploration game set in a procedurally generated universe featuring space combat, planetary base-building, and discovery."
@@ -206,6 +207,20 @@ discountCodes = [
         discount:2
     }
 ]
+
+const genres = [
+  "strategy",
+  "indie",
+  "simulator",
+  "horror",
+  "shooter",
+  "RPG",
+  "open world",
+  "survival",
+  "sports",
+  "multiplayer"
+];
+
 const Usercart = {}
 let total = 0
 const htmltotal = document.querySelector(".total")
@@ -357,13 +372,16 @@ function cartinject(dataa){
 }   
 
 function filterbygenre(x){
-    card = document.querySelectorAll(".card");
-    
+    cardss = document.querySelectorAll(".card");
+    for(const i of cardss){
+        i.style.display = "flex";
+    }
     for(let i = 0; i < games.length; i++){
         card = document.querySelector(`[data-item = "${i}"]`)
         let list = card.getAttribute("data-genre").split(",")
-        if((list.includes(x.value))){
+        if(!(list.includes(x.value))){
             card.style.display = "none"
+
         }
         if(x.value === ""){
             card.style.display = "flex";
@@ -371,7 +389,14 @@ function filterbygenre(x){
     }
 }
  
-
+function genrepush(list){
+    const options = document.querySelector(".goptions")
+    for(const i of list){
+        options.insertAdjacentHTML("beforeend", 
+            `<p> ${i} </p>`
+        )
+    }
+}
 
 
 
@@ -397,6 +422,9 @@ document.querySelector(".filter").addEventListener("submit", function (event) {
     event.preventDefault();
     let x = document.querySelector("#genreSearch");
     filterbygenre(x);
+    console.log(x.value);
+    x.value = ""
+    
     
  });
 document.querySelector(".coupon").addEventListener("submit", function(event){
