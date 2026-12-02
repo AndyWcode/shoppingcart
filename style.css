@@ -12,7 +12,21 @@ body{
     background-image: linear-gradient(rgba(65,105,225, .6)), url("https://wallpapercave.com/wp/wp2675371.png");
     background-size: cover;
 }
-
+.goptions{
+    font-size: 20px;
+    font-family: "Redaction 50", sans-serif;
+    color: #041e36;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);  
+    gap: 10px;                              
+    background-color: #f1f1f1;
+    padding :5px;
+    border-radius: 20px;
+    border-color: #0a4a85;
+    border-style: solid;
+    border-width: 5px;
+}
 .title{
     display: flex;
     font-size: 5rem;

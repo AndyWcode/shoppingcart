@@ -214,11 +214,44 @@ const genres = [
   "simulator",
   "horror",
   "shooter",
-  "RPG",
+  "rpg",
   "open world",
   "survival",
   "sports",
-  "multiplayer"
+  "multiplayer",
+  "roguelike",
+  "deck-builder",
+  "card game",
+  "single player",
+  "city-builder",
+  "management",
+  "sandbox",
+  "co-op",
+  "first-person",
+  "puzzle",
+  "tactical",
+  "aviation",
+  "moba",
+  "action",
+  "competitive",
+  "fps",
+  "asymmetrical",
+  "stealth",
+  "adventure",
+  "western",
+  "story-driven",
+  "co-op shooter",
+  "sci-fi",
+  "farming sim",
+  "hero shooter",
+  "mmorpg",
+  "fantasy",
+  "turn-based",
+  "racing",
+  "arcade",
+  "basketball",
+  "zombie",
+  "exploration"
 ];
 
 const Usercart = {}
@@ -389,14 +422,10 @@ function filterbygenre(x){
     }
 }
  
-function genrepush(list){
+function genrepush(x){
     const options = document.querySelector(".goptions")
-    for(const i of list){
-        options.insertAdjacentHTML("beforeend", 
-            `<p> ${i} </p>`
-        )
+        options.insertAdjacentHTML("beforeend", `<p> ${x} </p>` )
     }
-}
 
 
 
@@ -404,7 +433,9 @@ for(let i = 0; i<games.length;i++){
     
     inject(games[i],i);
 }
-
+for(const i of genres){
+    genrepush(i);
+}
 
 
 const addtocartbuttons = document.querySelectorAll(".cBTN");
@@ -424,7 +455,7 @@ document.querySelector(".filter").addEventListener("submit", function (event) {
     filterbygenre(x);
     console.log(x.value);
     x.value = ""
-    
+    console.log(games[17].genre.includes(`"${x}"`));
     
  });
 document.querySelector(".coupon").addEventListener("submit", function(event){
