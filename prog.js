@@ -427,7 +427,11 @@ function genrepush(x){
         options.insertAdjacentHTML("beforeend", `<p> ${x} </p>` )
     }
 
-
+function buy(){
+    Usercart.forEach((game) => {
+        delete game
+    })
+}
 
 for(let i = 0; i<games.length;i++){
     
@@ -455,7 +459,7 @@ document.querySelector(".filter").addEventListener("submit", function (event) {
     filterbygenre(x);
     console.log(x.value);
     x.value = ""
-    console.log(games[17].genre.includes(`"${x}"`));
+    console.log(games[17].genre.includes(x));
     
  });
 document.querySelector(".coupon").addEventListener("submit", function(event){

@@ -12,21 +12,8 @@ body{
     background-image: linear-gradient(rgba(65,105,225, .6)), url("https://wallpapercave.com/wp/wp2675371.png");
     background-size: cover;
 }
-.goptions{
-    font-size: 20px;
-    font-family: "Redaction 50", sans-serif;
-    color: #041e36;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, 1fr);  
-    gap: 10px;                              
-    background-color: #f1f1f1;
-    padding :5px;
-    border-radius: 20px;
-    border-color: #0a4a85;
-    border-style: solid;
-    border-width: 5px;
-}
+
+
 .title{
     display: flex;
     font-size: 5rem;
@@ -49,7 +36,6 @@ body{
     font-family:"Redaction 50", sans-serif;
     font-size: 5rem;
     height: 100vh;
-
     background-image: url("https://www.icegif.com/wp-content/uploads/2025/12/terraria-icegif-7.gif"); 
     background-size: cover;
     background-position: center;
@@ -61,10 +47,26 @@ body{
     padding: 2rem;
     color: #ffffff ;
     text-shadow: 10px 10px #00abfb;
+    flex-direction: column;
     
 }   
-    
 
+ .goptions{
+    display: grid;
+    font-size: 20px;
+    font-family: "Redaction 50", sans-serif;
+    color: #041e36;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);  
+    gap: 10px;                              
+    background-color: #f1f1f1;
+    padding :5px;
+    border-radius: 20px;
+    border-color: #0a4a85;
+    border-style: solid;
+    border-width: 5px;
+} 
 
 .container{
     display: flex;
@@ -301,4 +303,16 @@ body{
     width: 10rem;
     height: 30px;
     font-size: 20px;
+}
+
+.buy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 70%;
+    height: 7rem;
+    border-radius: 5px;
+    margin-left: 15%;
+
 }
